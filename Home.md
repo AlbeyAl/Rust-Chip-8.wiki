@@ -1,5 +1,7 @@
 # Welcome to the Rust CHIP-8 wiki!
 
+### [Discord](https://discord.gg/93X3TH9)
+
 Coming from a high-level language (*cough* C# *cough*), Rust is my first low-level language I've started learning. To accomplish the task of getting used to Rust, I decided to start porting over the infamous CHIP-8 interpreter.
 
 ***
