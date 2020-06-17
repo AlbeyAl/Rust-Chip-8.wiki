@@ -14,6 +14,7 @@ If you're unfamiliar with Chip 8 and would like to learn more, I recommend this 
 ***
 
 # Opcode (operation codes) with their respective instruction sets:
+(all the text below were copied from this wonderful website http://devernay.free.fr/hacks/chip8/C8TECH10.HTM)
 
 ### 0nnn - SYS addr
 > Jump to a machine code routine at nnn.
