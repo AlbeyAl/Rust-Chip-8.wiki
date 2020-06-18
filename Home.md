@@ -6,7 +6,7 @@ Coming from a high-level language (*cough* C# *cough*), Rust is my first low-lev
 
 ***
 
-If you're unfamiliar with CHIP-8 and would like to learn more, I recommend this websites to get your caught up to speed:
+If you're unfamiliar with CHIP-8 and would like to learn more, I recommend these websites to get your caught up to speed:
 
 [CHIP-8 Wiki](https://en.wikipedia.org/wiki/CHIP-8),
 
@@ -14,7 +14,9 @@ If you're unfamiliar with CHIP-8 and would like to learn more, I recommend this 
 
 [Very detailed CHIP-8 technical document](http://devernay.free.fr/hacks/chip8/C8TECH10.HTM)
 
-Although I’m referencing different technical documents and websites, all the src code in this repository is written by myself. You will see my attempts at trying to optimize the amount of memory and CPU usage being used. Feel free to copy this code and use it as you’d like!
+[A different Rust built CHIP-8 Interpreter that is incredible!](https://github.com/ColinEberhardt/wasm-rust-chip8)
+
+Although you can see that there are a lot of different interpreters built (even some in Rust), this is my personal take on it. Please feel free to reach out to critique my code, and even better yet, please feel free to use the src code as you wish!
 ***
 
 
