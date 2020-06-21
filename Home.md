@@ -16,6 +16,8 @@ If you're unfamiliar with CHIP-8 and would like to learn more, I recommend these
 
 [A different Rust built CHIP-8 Interpreter that is incredible!](https://github.com/ColinEberhardt/wasm-rust-chip8)
 
+[This isn't a CHIP-8 Interpreter, but the blog was still helpful in reading files!](https://kyle.space/posts/i-made-a-nes-emulator/)
+
 Although you can see that there are a lot of different interpreters built (even some in Rust), this is my personal take on it. Please feel free to reach out to critique my code, and even better yet, please feel free to use the src code as you wish!
 ***
 
